@@ -1,6 +1,6 @@
 // ---------- Settings ----------
 // Change this if your uvicorn server runs on a different port.
-const API_BASE_URL = "http://127.0.0.1:8000";
+const API_BASE_URL = "https://mentalhealthscorepredictor-q6ny.onrender.com";
 const PREDICT_URL = `${API_BASE_URL}/predict`;
 // The ring fills according to score / SCORE_MAX. Adjust if your model's scale differs.
 const SCORE_MAX = 100;
